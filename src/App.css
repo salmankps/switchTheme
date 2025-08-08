@@ -1,0 +1,28 @@
+.lightTheme{
+  display: flex;
+  background-color: white;
+  color: black;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  
+  justify-content: center;
+}
+.darkTheme{
+  display: flex;
+  background-color: #121212;
+  color: white;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  
+  justify-content: center;
+}
+
+button{
+  height: 40px;
+  width: 90px;
+  border-radius: 30px;
+  
+
+}
